@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace Quick_Dish.Models;
 
-public partial class Category
+public partial class Category : IEntityWithId
 {
     public int Id { get; set; }
 
